@@ -39,5 +39,9 @@ for (int i = 0; i < Highscoresname.Count; i++)
 {
     Console.WriteLine();
 }
+for (int i = 0; i < Highscore.Count; i++)
+{
+    Console.WriteLine();
+}
 
 Console.ReadLine(); 
